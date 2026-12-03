@@ -1,4 +1,4 @@
-> [!NOTE] Quick Overview
+> Quick Overview
 > **The repository**
 > A React scaffold built on Vite with TypeScript. There is no backend
 > prepared — that's up to you.
