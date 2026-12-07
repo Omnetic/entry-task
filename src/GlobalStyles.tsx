@@ -1,18 +1,11 @@
 /**
- *
  * GlobalStyle
  *
- * A helper function to generate a special StyledComponent that handles global styles.
- * Normally, styled components are automatically scoped to a local CSS class and therefore isolated from
- * other components. In the case of createGlobalStyle, this limitation is removed and things like CSS
- * resets or base stylesheets can be applied.
- *
- * @see https://styled-components.com/docs/api
+ * Plain CSS reset and base styles, rendered once as a <style> element.
  */
-import {createGlobalStyle} from 'styled-components';
 import {colors, fontFamily} from './theme/tokens';
 
-const GlobalStyle = createGlobalStyle`
+const css = `
   html, body, div, span, applet, object, iframe,
    h1, h2, h3, h4, h5, h6, p, blockquote, pre,
    a, abbr, acronym, address, big, cite, code,
@@ -73,4 +66,6 @@ const GlobalStyle = createGlobalStyle`
    }
  `;
 
-export default GlobalStyle;
+export default function GlobalStyle() {
+  return <style>{css}</style>;
+}
