@@ -12,6 +12,11 @@
 > We advise you to use AI tools (Claude, Copilot, Cursor, …) — we do, daily.
 > But submit only code you own: in the interview you will extend this exact
 > project live.
+>
+> **Scope & quality**
+> Build exactly what's listed — nothing more. No extra features, no
+> over-engineering. We grade quality, not quantity: show us the best code you
+> can write.
 
 ![Zentask](./src/assets/readme/banner.png)
 
@@ -45,6 +50,9 @@ Build it against your own API, matching the prototype in `prototype/index.html`.
 4. Clicking a todo opens the todo detail page
 5. The detail shows the todo in full length, with edit, delete, and
    mark-as-completed actions
+6. The task form tracks unsaved changes: Save/Create stays disabled until the
+   form is valid and actually differs from the saved values — reverting your
+   edits re-disables it. Discard restores the saved values.
 
 #### Technical requirements
 
